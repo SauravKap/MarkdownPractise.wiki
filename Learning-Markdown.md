@@ -8,8 +8,6 @@
 
 [Weblink](#Weblink)
 
-[Link to an email address](#Link-to-an-email-address)
-
 [Uploading an Image](#Uploading-an-Image)
 
 # Markdown Syntax Demo
@@ -36,10 +34,6 @@ S.No. | Name | Roll no. | Interests
 ### Weblink
 
 [Content writing course](https://ect.co.in/content-writing-courses/)
-
-### Link to an email address
-
-[Email to](mailto:sauravkap25@gmail.com)
 
 ## Uploading an Image
 
