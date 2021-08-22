@@ -29,4 +29,6 @@ S.No. | Name | Roll no. | Interests
 
 ## Uploading an Image
 
+![Chia Pet Car](https://github.com/SauravKap/MarkdownPractise/blob/main/Chia%20car.jpg)
+
 
