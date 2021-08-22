@@ -1,3 +1,17 @@
+# Table of content
+
+[Markdown Syntax Demo](#Markdown-Syntax-Demo)
+
+[How to create a table](#How-to-create-a-table)
+
+[Creating a link to a web and email address](#Creating-a-link-to-a-web-and-email-address)
+
+[Weblink](#Weblink)
+
+[Link to an email address](#Link-to-an-email-address)
+
+[Uploading an Image](#Uploading-an-Image)
+
 # Markdown Syntax Demo
 
 We are going to learn the following:
